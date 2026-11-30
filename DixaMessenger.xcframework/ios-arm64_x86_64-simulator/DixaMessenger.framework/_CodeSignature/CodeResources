@@ -10,7 +10,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		7EahRlWLEpjyWRnS8myKZSuhsds=
+		7NkLf9VYapfN2XHSIxd9jpuWKzQ=
 		</data>
 		<key>Modules/DixaMessenger.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -58,11 +58,11 @@
 		</data>
 		<key>Modules_Localization.bundle/Info.plist</key>
 		<data>
-		YPn9of+7dMZmKa5G7hAHWTmHUxw=
+		qnA71ClAEqYgFedcITqlp+QiIIY=
 		</data>
 		<key>Modules_Localization.bundle/_CodeSignature/CodeDirectory</key>
 		<data>
-		M7WtySkkDBPqaIZIm+OfjgAyxsg=
+		fg1EXeCLZQEc4YcZtlm6BZE+ZQk=
 		</data>
 		<key>Modules_Localization.bundle/_CodeSignature/CodeRequirements</key>
 		<data>
@@ -70,7 +70,7 @@
 		</data>
 		<key>Modules_Localization.bundle/_CodeSignature/CodeRequirements-1</key>
 		<data>
-		Ae00ZVvU6M+8G+fuN4hxBPVJv+8=
+		gjbEU1ZmiXYN/RbzibyS8dFCR+Y=
 		</data>
 		<key>Modules_Localization.bundle/_CodeSignature/CodeResources</key>
 		<data>
@@ -401,11 +401,11 @@
 		</data>
 		<key>Modules_Looks.bundle/Info.plist</key>
 		<data>
-		FFJ2F+GIzycapmnUnJ6bLnN+orQ=
+		ClRr01O5uMNL/aHTe49Lg2GHt1c=
 		</data>
 		<key>Modules_Looks.bundle/_CodeSignature/CodeDirectory</key>
 		<data>
-		nEpOEm7yw4Q0cv+wffwKHp0ao6w=
+		KDIWFJHbOXyEDQc0czrg2UMV2MQ=
 		</data>
 		<key>Modules_Looks.bundle/_CodeSignature/CodeRequirements</key>
 		<data>
@@ -413,7 +413,7 @@
 		</data>
 		<key>Modules_Looks.bundle/_CodeSignature/CodeRequirements-1</key>
 		<data>
-		jXToF9GM93rbnh/HcBY5XJzK8uU=
+		tu2yzwGPNOxb/fcuzlQ++ZKUTgY=
 		</data>
 		<key>Modules_Looks.bundle/_CodeSignature/CodeResources</key>
 		<data>
@@ -558,14 +558,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ivjO5h7rKfydCHu3RXB7NCtDEvyPucbjDwHMJzRXeX0=
+			OLHqSlUT8sf3IXTJav1WG/zAesf5zmGwNMPHdsZv/AE=
 			</data>
 		</dict>
 		<key>Modules_Localization.bundle/_CodeSignature/CodeDirectory</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			tGGfcLJrlTnRnjLIfJlrpxW11C4RlVTSsM71ALix3g8=
+			7/iEWq0vkMROGhm+kLjFQJrYDpJ6KyDaeLD53Z7EOoc=
 			</data>
 		</dict>
 		<key>Modules_Localization.bundle/_CodeSignature/CodeRequirements</key>
@@ -579,7 +579,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			auMBPJtHQ2t/dXLK76zAzDL8el2Yr5OeoKNsmabVYhg=
+			UllxpJq4fnN07GXmKFy3O3zgYnBGyyCC4U5u89A9hZQ=
 			</data>
 		</dict>
 		<key>Modules_Localization.bundle/_CodeSignature/CodeResources</key>
@@ -922,14 +922,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			gXA82jrkhO7r1sc4MplSOJQEm/WZFqmWIfDpmWAryjU=
+			KlGg5T2AkdjR46RKwcL1or7/g5w1vlwgh2ydZVJNMKw=
 			</data>
 		</dict>
 		<key>Modules_Looks.bundle/_CodeSignature/CodeDirectory</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			I7BSRAGyjsyAX8Ksmou59u3FIgklbt5f/5W3KnPRVDw=
+			LejzwBlUlPK8SKgbAvXcpCl7GD7CKvEdmMtqh/RWcaI=
 			</data>
 		</dict>
 		<key>Modules_Looks.bundle/_CodeSignature/CodeRequirements</key>
@@ -943,7 +943,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			MBMMnvaLKeIsgin2Pqxe+pjj6QdKhTs/3iAn1MIZ/Jw=
+			O74jojnXrl3y4IEAz1wM8muTtZ0FiXt8IeZABpWZkVk=
 			</data>
 		</dict>
 		<key>Modules_Looks.bundle/_CodeSignature/CodeResources</key>

@@ -13,6 +13,6 @@ let package = Package(
             targets: ["DixaMessenger"]),
     ],
     targets: [
-        .binaryTarget(name: "DixaMessenger", url: "https://github.com/dixahq/ios-messenger/releases/download/2.3.1/DixaMessenger.xcframework.zip", checksum: "c4303a876d3cd14cdad098dff987ec2053ab4e407e9c4c8cbe8d3ff38968c961")
+        .binaryTarget(name: "DixaMessenger", url: "https://github.com/dixahq/ios-messenger/releases/download/2.3.2/DixaMessenger.xcframework.zip", checksum: "e1e8625c97a07b69fc1e640f1cf67831472d97fbfdfbf7901be07a7f3383b04c")
     ]
 )
